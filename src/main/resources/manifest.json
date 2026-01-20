@@ -1,0 +1,13 @@
+{
+  "Group": "Fragnet",
+  "Name": "PlayersCommand",
+  "Version": "1.0.0",
+  "Authors": [
+    {
+      "Name": "Fragnet"
+    }
+  ],
+  "Main": "com.fragnet.hytale.players.PlayersPlugin",
+  "ServerVersion": "*",
+  "Dependencies": {}
+}
